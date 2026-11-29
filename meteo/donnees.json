@@ -1,0 +1,418 @@
+{
+ "commune": "Anneyron",
+ "departement": "26",
+ "maj": "2026-11-29T22:17:07Z",
+ "source": "classeur des relevés de Anneyron",
+ "referentiel": [],
+ "aVerifier": [
+  {
+   "site": "ANNN-01",
+   "nom": "Rue de l'Europe",
+   "lat": 45.273782,
+   "lon": 4.88595,
+   "flux": "verre",
+   "nbUnites": 11
+  },
+  {
+   "site": "ANNN-01",
+   "nom": "Rue de l'Europe",
+   "lat": 45.273782,
+   "lon": 4.88595,
+   "flux": "emballages",
+   "nbUnites": 11
+  },
+  {
+   "site": "ANNN-02",
+   "nom": "Route de Fondeville",
+   "lat": 45.265187,
+   "lon": 4.863961,
+   "flux": "verre",
+   "nbUnites": 1
+  },
+  {
+   "site": "ANNN-03",
+   "nom": "Rue Jules Ferry",
+   "lat": 45.276799,
+   "lon": 4.885916,
+   "flux": "ordures_menageres",
+   "nbUnites": 1
+  },
+  {
+   "site": "ANNN-03",
+   "nom": "Rue Jules Ferry",
+   "lat": 45.276799,
+   "lon": 4.885916,
+   "flux": "emballages",
+   "nbUnites": 1
+  },
+  {
+   "site": "ANNN-03",
+   "nom": "Rue Jules Ferry",
+   "lat": 45.276799,
+   "lon": 4.885916,
+   "flux": "verre",
+   "nbUnites": 1
+  },
+  {
+   "site": "ANNN-03",
+   "nom": "Rue Jules Ferry",
+   "lat": 45.276799,
+   "lon": 4.885916,
+   "flux": "papier",
+   "nbUnites": 1
+  },
+  {
+   "site": "ANNN-03",
+   "nom": "Rue Jules Ferry",
+   "lat": 45.276799,
+   "lon": 4.885916,
+   "flux": "carton",
+   "nbUnites": 1
+  },
+  {
+   "site": "ANNN-03",
+   "nom": "Rue Jules Ferry",
+   "lat": 45.276799,
+   "lon": 4.885916,
+   "flux": "textile",
+   "nbUnites": 1
+  },
+  {
+   "site": "ANNN-04",
+   "nom": "Route des Secrétaires",
+   "lat": 45.268226,
+   "lon": 4.917995,
+   "flux": "ordures_menageres",
+   "nbUnites": 1
+  },
+  {
+   "site": "ANNN-04",
+   "nom": "Route des Secrétaires",
+   "lat": 45.268226,
+   "lon": 4.917995,
+   "flux": "emballages",
+   "nbUnites": 1
+  },
+  {
+   "site": "ANNN-04",
+   "nom": "Route des Secrétaires",
+   "lat": 45.268226,
+   "lon": 4.917995,
+   "flux": "verre",
+   "nbUnites": 1
+  },
+  {
+   "site": "ANNN-04",
+   "nom": "Route des Secrétaires",
+   "lat": 45.268226,
+   "lon": 4.917995,
+   "flux": "papier",
+   "nbUnites": 1
+  },
+  {
+   "site": "ANNN-04",
+   "nom": "Route des Secrétaires",
+   "lat": 45.268226,
+   "lon": 4.917995,
+   "flux": "carton",
+   "nbUnites": 1
+  },
+  {
+   "site": "ANNN-04",
+   "nom": "Route des Secrétaires",
+   "lat": 45.268226,
+   "lon": 4.917995,
+   "flux": "textile",
+   "nbUnites": 1
+  },
+  {
+   "site": "ANNN-05",
+   "nom": "Rue de l'Argentelle",
+   "lat": 45.26715,
+   "lon": 4.886513,
+   "flux": "ordures_menageres",
+   "nbUnites": 1
+  },
+  {
+   "site": "ANNN-05",
+   "nom": "Rue de l'Argentelle",
+   "lat": 45.26715,
+   "lon": 4.886513,
+   "flux": "emballages",
+   "nbUnites": 1
+  },
+  {
+   "site": "ANNN-05",
+   "nom": "Rue de l'Argentelle",
+   "lat": 45.26715,
+   "lon": 4.886513,
+   "flux": "verre",
+   "nbUnites": 1
+  },
+  {
+   "site": "ANNN-05",
+   "nom": "Rue de l'Argentelle",
+   "lat": 45.26715,
+   "lon": 4.886513,
+   "flux": "papier",
+   "nbUnites": 1
+  },
+  {
+   "site": "ANNN-05",
+   "nom": "Rue de l'Argentelle",
+   "lat": 45.26715,
+   "lon": 4.886513,
+   "flux": "carton",
+   "nbUnites": 1
+  },
+  {
+   "site": "ANNN-05",
+   "nom": "Rue de l'Argentelle",
+   "lat": 45.26715,
+   "lon": 4.886513,
+   "flux": "textile",
+   "nbUnites": 1
+  },
+  {
+   "site": "ANNN-06",
+   "nom": "Route du Creux de la Thine",
+   "lat": 45.274018,
+   "lon": 4.869497,
+   "flux": "ordures_menageres",
+   "nbUnites": 1
+  },
+  {
+   "site": "ANNN-06",
+   "nom": "Route du Creux de la Thine",
+   "lat": 45.274018,
+   "lon": 4.869497,
+   "flux": "emballages",
+   "nbUnites": 1
+  },
+  {
+   "site": "ANNN-06",
+   "nom": "Route du Creux de la Thine",
+   "lat": 45.274018,
+   "lon": 4.869497,
+   "flux": "verre",
+   "nbUnites": 1
+  },
+  {
+   "site": "ANNN-06",
+   "nom": "Route du Creux de la Thine",
+   "lat": 45.274018,
+   "lon": 4.869497,
+   "flux": "papier",
+   "nbUnites": 1
+  },
+  {
+   "site": "ANNN-06",
+   "nom": "Route du Creux de la Thine",
+   "lat": 45.274018,
+   "lon": 4.869497,
+   "flux": "carton",
+   "nbUnites": 1
+  },
+  {
+   "site": "ANNN-06",
+   "nom": "Route du Creux de la Thine",
+   "lat": 45.274018,
+   "lon": 4.869497,
+   "flux": "textile",
+   "nbUnites": 1
+  },
+  {
+   "site": "ANNN-07",
+   "nom": "Square des Allegrets",
+   "lat": 45.270356,
+   "lon": 4.883972,
+   "flux": "ordures_menageres",
+   "nbUnites": 1
+  },
+  {
+   "site": "ANNN-07",
+   "nom": "Square des Allegrets",
+   "lat": 45.270356,
+   "lon": 4.883972,
+   "flux": "emballages",
+   "nbUnites": 1
+  },
+  {
+   "site": "ANNN-07",
+   "nom": "Square des Allegrets",
+   "lat": 45.270356,
+   "lon": 4.883972,
+   "flux": "verre",
+   "nbUnites": 1
+  },
+  {
+   "site": "ANNN-07",
+   "nom": "Square des Allegrets",
+   "lat": 45.270356,
+   "lon": 4.883972,
+   "flux": "papier",
+   "nbUnites": 1
+  },
+  {
+   "site": "ANNN-07",
+   "nom": "Square des Allegrets",
+   "lat": 45.270356,
+   "lon": 4.883972,
+   "flux": "carton",
+   "nbUnites": 1
+  },
+  {
+   "site": "ANNN-07",
+   "nom": "Square des Allegrets",
+   "lat": 45.270356,
+   "lon": 4.883972,
+   "flux": "textile",
+   "nbUnites": 1
+  },
+  {
+   "site": "ANNN-08",
+   "nom": "Route d'Epinouze",
+   "lat": 45.276418,
+   "lon": 4.898702,
+   "flux": "ordures_menageres",
+   "nbUnites": 1
+  },
+  {
+   "site": "ANNN-08",
+   "nom": "Route d'Epinouze",
+   "lat": 45.276418,
+   "lon": 4.898702,
+   "flux": "emballages",
+   "nbUnites": 1
+  },
+  {
+   "site": "ANNN-08",
+   "nom": "Route d'Epinouze",
+   "lat": 45.276418,
+   "lon": 4.898702,
+   "flux": "verre",
+   "nbUnites": 1
+  },
+  {
+   "site": "ANNN-08",
+   "nom": "Route d'Epinouze",
+   "lat": 45.276418,
+   "lon": 4.898702,
+   "flux": "papier",
+   "nbUnites": 1
+  },
+  {
+   "site": "ANNN-08",
+   "nom": "Route d'Epinouze",
+   "lat": 45.276418,
+   "lon": 4.898702,
+   "flux": "carton",
+   "nbUnites": 1
+  },
+  {
+   "site": "ANNN-08",
+   "nom": "Route d'Epinouze",
+   "lat": 45.276418,
+   "lon": 4.898702,
+   "flux": "textile",
+   "nbUnites": 1
+  },
+  {
+   "site": "ANNN-09",
+   "nom": "Route de la Valloire",
+   "lat": 45.286199,
+   "lon": 4.880416,
+   "flux": "ordures_menageres",
+   "nbUnites": 1
+  },
+  {
+   "site": "ANNN-09",
+   "nom": "Route de la Valloire",
+   "lat": 45.286199,
+   "lon": 4.880416,
+   "flux": "emballages",
+   "nbUnites": 1
+  },
+  {
+   "site": "ANNN-09",
+   "nom": "Route de la Valloire",
+   "lat": 45.286199,
+   "lon": 4.880416,
+   "flux": "verre",
+   "nbUnites": 1
+  },
+  {
+   "site": "ANNN-09",
+   "nom": "Route de la Valloire",
+   "lat": 45.286199,
+   "lon": 4.880416,
+   "flux": "papier",
+   "nbUnites": 1
+  },
+  {
+   "site": "ANNN-09",
+   "nom": "Route de la Valloire",
+   "lat": 45.286199,
+   "lon": 4.880416,
+   "flux": "carton",
+   "nbUnites": 1
+  },
+  {
+   "site": "ANNN-09",
+   "nom": "Route de la Valloire",
+   "lat": 45.286199,
+   "lon": 4.880416,
+   "flux": "textile",
+   "nbUnites": 1
+  },
+  {
+   "site": "ANNN-10",
+   "nom": "Rue des Armarines",
+   "lat": 45.273981,
+   "lon": 4.893544,
+   "flux": "ordures_menageres",
+   "nbUnites": 1
+  },
+  {
+   "site": "ANNN-10",
+   "nom": "Rue des Armarines",
+   "lat": 45.273981,
+   "lon": 4.893544,
+   "flux": "emballages",
+   "nbUnites": 1
+  },
+  {
+   "site": "ANNN-10",
+   "nom": "Rue des Armarines",
+   "lat": 45.273981,
+   "lon": 4.893544,
+   "flux": "verre",
+   "nbUnites": 1
+  },
+  {
+   "site": "ANNN-10",
+   "nom": "Rue des Armarines",
+   "lat": 45.273981,
+   "lon": 4.893544,
+   "flux": "papier",
+   "nbUnites": 1
+  },
+  {
+   "site": "ANNN-10",
+   "nom": "Rue des Armarines",
+   "lat": 45.273981,
+   "lon": 4.893544,
+   "flux": "carton",
+   "nbUnites": 1
+  },
+  {
+   "site": "ANNN-10",
+   "nom": "Rue des Armarines",
+   "lat": 45.273981,
+   "lon": 4.893544,
+   "flux": "textile",
+   "nbUnites": 1
+  }
+ ],
+ "observations": []
+}
