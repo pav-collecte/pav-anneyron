@@ -1,0 +1,43 @@
+{
+  "_": "Généré par n8n depuis l’onglet Parametres du classeur de la commune. Ne pas modifier ici : ce serait écrasé.",
+  "commune": {
+    "nom": "Anneyron",
+    "departement": "26",
+    "codePostal": "26140",
+    "codeInsee": "26010",
+    "prefixeCode": "ANNN",
+    "maire": "Patricia BOIDIN",
+    "telephone": "04 75 31 51 11",
+    "email": "mairie@anneyron.fr",
+    "siteMairie": "https://www.anneyron.fr/",
+    "logo": "logo.png",
+    "logoDrive": "https://drive.google.com/file/d/1WO28iFEv5pbr4peeE7onLqMd3INskxfo/view"
+  },
+  "adresses": {
+    "application": "https://pav-collecte.github.io/pav-anneyron/",
+    "meteo": "https://pav-collecte.github.io/pav-anneyron/meteo/",
+    "referentiel": "meteo/donnees.json"
+  },
+  "terrain": {
+    "rayonM": 100,
+    "precisionMaxM": 30,
+    "alerteJours": 2
+  },
+  "mentions": {
+    "source": "classeur de la commune, feuilles Référentiel et Observations"
+  },
+  "depot": {
+    "endpoint": "https://n8n.srv1040760.hstgr.cloud/webhook/pav-photo"
+  },
+  "photos": {
+    "hebergeur": "google-drive",
+    "vue": "https://drive.google.com/file/d/{id}/view",
+    "vignette": "https://drive.google.com/thumbnail?id={id}&sz=w{largeur}"
+  },
+  "meteo": {
+    "seuilGrandeVille": 200
+  },
+  "avis": {
+    "apresEnvois": 10
+  }
+}
