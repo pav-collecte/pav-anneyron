@@ -1,10 +1,9 @@
 {
  "commune": "Anneyron",
  "departement": "26",
- "maj": "2026-11-29T22:17:07Z",
+ "maj": "2026-11-29T23:02:04Z",
  "source": "classeur des relevés de Anneyron",
- "referentiel": [],
- "aVerifier": [
+ "referentiel": [
   {
    "site": "ANNN-01",
    "nom": "Rue de l'Europe",
@@ -414,5 +413,6 @@
    "nbUnites": 1
   }
  ],
+ "aVerifier": [],
  "observations": []
 }
